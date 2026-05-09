@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Ejercicios JavaScript Embebido</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ejercicios JavaScript Embebido</h1>
+        <p>Ejercicios del 1 al 4</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#ej1">Ejercicio 1</a></li>
+            <li><a href="#ej2">Ejercicio 2</a></li>
+            <li><a href="#ej3">Ejercicio 3</a></li>
+            <li><a href="#ej4">Ejercicio 4</a></li>
+        </ul>
+    </nav>
+
+    <div class="contenedor">
+
+        <!-- EJERCICIO 1 -->
+        <section class="card" id="ej1">
+
+            <h2>1. Suma de dos números</h2>
+
+            <p>
+                Crear una página HTML que permita sumar dos números definidos en el código JavaScript embebido.
+            </p>
+
+            <div class="resultado" id="resultado1"></div>
+
+            <script>
+                let num1 = 15;
+                let num2 = 8;
+                let suma = num1 + num2;
+
+                document.getElementById("resultado1").innerHTML =
+                `La suma de ${num1} + ${num2} es: ${suma}`;
+            </script>
+
+        </section>
+
+        <!-- EJERCICIO 2 -->
+        <section class="card" id="ej2">
+
+            <h2>2. Número par o impar</h2>
+
+            <p>
+                Evaluar si un número es par o impar.
+            </p>
+
+            <div class="resultado" id="resultado2"></div>
+
+            <script>
+                let numero = 12;
+
+                let mensaje =
+                    (numero % 2 == 0)
+                    ? "Par"
+                    : "Impar";
+
+                document.getElementById("resultado2").innerHTML =
+                `El número ${numero} es: ${mensaje}`;
+            </script>
+
+        </section>
+
+        <!-- EJERCICIO 3 -->
+        <section class="card" id="ej3">
+
+            <h2>3. Promedio de tres notas</h2>
+
+            <p>
+                Calcular el promedio de tres notas.
+            </p>
+
+            <div class="resultado" id="resultado3"></div>
+
+            <script>
+                let nota1 = 14;
+                let nota2 = 16;
+                let nota3 = 18;
+
+                let promedio =
+                    (nota1 + nota2 + nota3) / 3;
+
+                document.getElementById("resultado3").innerHTML =
+                `
+                Las notas son ${nota1}, ${nota2} y ${nota3} <br>
+                El promedio es: ${promedio}
+                `;
+            </script>
+
+        </section>
+
+        <!-- EJERCICIO 4 -->
+        <section class="card" id="ej4">
+
+            <h2>4. Mayor o menor de edad</h2>
+
+            <p>
+                Mostrar un mensaje según la edad.
+            </p>
+
+            <div class="resultado" id="resultado4"></div>
+
+            <script>
+                let edad = 20;
+
+                let resultadoEdad =
+                    (edad >= 18)
+                    ? "Mayor de edad"
+                    : "Menor de edad";
+
+                document.getElementById("resultado4").innerHTML =
+                `
+                Edad ingresada: ${edad} <br>
+                Resultado: ${resultadoEdad}
+                `;
+            </script>
+
+        </section>
+
+    </div>
+
+</body>
+</html>
